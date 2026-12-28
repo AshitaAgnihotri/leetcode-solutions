@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/AshitaAgnihotri/leetcode-solutions/tree/master/0001-two-sum) |
 | [0051-n-queens](https://github.com/AshitaAgnihotri/leetcode-solutions/tree/master/0051-n-queens) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AshitaAgnihotri/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AshitaAgnihotri/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/AshitaAgnihotri/leetcode-solutions/tree/master/0001-two-sum) |
 | [1096-brace-expansion-ii](https://github.com/AshitaAgnihotri/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/AshitaAgnihotri/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/AshitaAgnihotri/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
